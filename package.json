@@ -1,0 +1,16 @@
+{
+  "name": "shopease-fullstack-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopEase — Complete Full-Stack E-Commerce Web Application (React + Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:backend": "npm run dev --prefix server",
+    "dev:frontend": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "start": "npm start --prefix server"
+  }
+}
